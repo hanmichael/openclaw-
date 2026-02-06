@@ -1,0 +1,23 @@
+{
+  "name": "openclaw-crypto-bot",
+  "version": "1.0.0",
+  "description": "Crypto market analysis bot with Telegram, Discord, and X/Twitter integration",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test": "node --test src/**/*.test.js"
+  },
+  "keywords": ["crypto", "telegram", "discord", "market-analysis", "bot"],
+  "author": "hanmichael",
+  "license": "MIT",
+  "dependencies": {
+    "telegraf": "^4.16.3",
+    "discord.js": "^14.16.3",
+    "axios": "^1.7.9",
+    "cheerio": "^1.0.0",
+    "node-cron": "^3.0.3",
+    "winston": "^3.17.0",
+    "dotenv": "^16.4.7"
+  }
+}
